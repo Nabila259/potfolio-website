@@ -1,102 +1,98 @@
-import Image from "next/image";
-
-export default function Home() {
+ export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className="max-w-5xl mx-auto px-6 py-10 text-gray-200 bg-gradient-to-b from-slate-900 to-slate-800 min-h-screen">
+      {/* Header */}
+      <header className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div className="flex items-center gap-4">
+          <div className="w-20 h-20 rounded-xl overflow-hidden border border-white/10">
+            <img src="/placeholder.jpg" alt="Nabila Mumtaz" className="w-full h-full object-cover" />
+          </div>
+          <div>
+            <h1 className="text-2xl font-bold">Nabila Mumtaz</h1>
+            <p className="text-sm text-slate-400">
+              Honest · Intelligent · Professional — AI/Developer/Creator
+            </p>
+          </div>
         </div>
+        <nav className="flex gap-4 text-slate-400">
+          <a href="#home" className="hover:text-white">Home</a>
+          <a href="#about" className="hover:text-white">About</a>
+          <a href="#projects" className="hover:text-white">Projects</a>
+          <a href="#contact" className="hover:text-white">Contact</a>
+        </nav>
+      </header>
+
+      {/* Hero Section */}
+      <main className="mt-10 grid lg:grid-cols-3 gap-6">
+        {/* Left Side */}
+        <section id="home" className="lg:col-span-2 bg-white/5 p-6 rounded-xl shadow">
+          <h2 className="text-xl font-semibold mb-2">Assalamualaikum — Main Nabila</h2>
+          <p className="text-slate-300">
+            Ye aapki portfolio website hai jismein aapke tamam social accounts, introduction aur contact details
+            diye gaye hain.
+          </p>
+
+          {/* Social Links */}
+          <div className="flex flex-wrap gap-3 mt-4">
+            <a href="https://facebook.com/HN" target="_blank" className="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20">
+              Facebook — HN
+            </a>
+            <a href="https://www.tiktok.com/@HN" target="_blank" className="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20">
+              TikTok — HN
+            </a>
+            <a href="https://instagram.com/nabilamumtaz" target="_blank" className="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20">
+              Instagram — nabilamumtaz
+            </a>
+            <a href="https://www.youtube.com/@nabilamumtaz" target="_blank" className="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20">
+              YouTube — nabilamumtaz
+            </a>
+            <a href="https://vercel.com/nabilamumtaz" target="_blank" className="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20">
+              Vercel — nabilamumtaz
+            </a>
+          </div>
+
+          {/* Projects */}
+          <div id="projects" className="mt-6">
+            <h3 className="text-lg font-semibold">Projects / Highlights</h3>
+            <ul className="list-disc list-inside text-slate-300">
+              <li>Simple portfolio website (this page)</li>
+              <li>Next.js responsive landing page</li>
+              <li>Designs & small AI projects</li>
+            </ul>
+          </div>
+        </section>
+
+        {/* Right Side */}
+        <aside className="flex flex-col gap-6">
+          <div id="about" className="bg-white/5 p-6 rounded-xl shadow">
+            <h3 className="text-lg font-semibold mb-2">About</h3>
+            <p className="text-slate-300">
+              Mein Nabila hoon — kaam dil se karti hoon, imaandar aur mehnati. Agar aap mujh se kaam lena chahte
+              hain to contact section mein message bhej dein.
+            </p>
+          </div>
+
+          <div id="contact" className="bg-white/5 p-6 rounded-xl shadow">
+            <h3 className="text-lg font-semibold mb-2">Contact</h3>
+            <ul className="space-y-2 text-slate-300">
+              <li><strong>WhatsApp:</strong> Nabila Mumtaz (number add karna hoga)</li>
+              <li><strong>Email:</strong> hello@nabila.example</li>
+              <li><strong>Location:</strong> Pakistan</li>
+            </ul>
+          </div>
+
+          <div className="bg-white/5 p-6 rounded-xl shadow">
+            <h3 className="text-lg font-semibold mb-2">Quick actions</h3>
+            <a href="#" className="inline-block px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20">
+              Send Message
+            </a>
+          </div>
+        </aside>
       </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+
+      {/* Footer */}
+      <footer className="mt-10 text-center text-slate-500 text-sm">
+        © {new Date().getFullYear()} Nabila Mumtaz — All rights reserved
       </footer>
     </div>
   );
